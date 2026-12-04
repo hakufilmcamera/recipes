@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--
+  hakufilmcamera.app/links - the link in Instagram's bio (Mel and the owner,
+  2026-12-04): the App Store, the website, recipes and support on one page,
+  our own rather than a third party's, so nothing on it tracks anyone. The
+  App Store button carries the campaign token ct=ig-bio (provider token
+  pt=129278629), so App Store Connect > Analytics > Acquisition > Campaigns
+  counts what came from the bio. Unlisted like /film/ and /card/: noindex,
+  and out of the sitemap - the home page carries the same links.
+-->
+<title>Haku — a film camera for iPhone</title>
+<meta name="description" content="Haku is a film camera for iPhone and iPhone Duo: ten film looks, real camera bodies, and an editor where nothing is ever baked in.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0b0c">
+<meta property="og:title" content="Haku — shoot through a film look">
+<meta property="og:description" content="Ten film looks, three camera bodies, and an editor where nothing is ever baked in. Made for iPhone and iPhone Duo.">
+<meta property="og:image" content="https://hakufilmcamera.app/assets/duo-open-camera.webp?v=4">
+<link rel="icon" href="/assets/icon.png">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500&text=%E3%83%8F%E3%82%AF&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/shared.css?v=8">
+<style>
+  /* Always the hero's night, whatever the phone's appearance: it opens from
+     Instagram, and the dusk photograph is the site's first impression too. */
+  html, body { background: var(--night); color: var(--snow); min-height: 100%; }
+  .stage { position: relative; min-height: 100vh; min-height: 100svh; overflow: hidden;
+           display: flex; flex-direction: column; align-items: center;
+           padding: max(56px, env(safe-area-inset-top)) var(--gutter) max(28px, env(safe-area-inset-bottom)); }
+  .stage::before { content: ""; position: absolute; inset: 0; z-index: 0;
+                   background: url(/assets/bg-dusk.jpg) center / cover; }
+  .stage::after { content: ""; position: absolute; inset: 0; z-index: 0;
+                  background: linear-gradient(180deg, rgba(11,11,12,.30), rgba(11,11,12,.20) 35%, rgba(11,11,12,.88) 85%); }
+  .col { position: relative; z-index: 1; width: 100%; max-width: 420px; margin: auto 0;
+         display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .icon { width: 96px; height: 96px; border-radius: 22px;
+          box-shadow: 0 14px 40px rgba(0,0,0,.35), 0 0 0 1px rgba(255,255,255,.12); }
+  .col .lockup { font-size: 30px; margin-top: 26px; --kana: #ED6533; }
+  h1 { font: 400 clamp(30px, 8.4vw, 38px)/1.05 var(--display); letter-spacing: .01em; margin: 18px 0 0;
+       text-shadow: 0 2px 18px rgba(0,0,0,.25); }
+  .lede { color: rgba(245,245,247,.82); font-size: 16px; line-height: 1.45; margin: 12px 0 0; max-width: 330px; }
+  .links { list-style: none; padding: 0; margin: 34px 0 0; width: 100%; display: grid; gap: 12px; }
+  .links a { display: flex; align-items: center; gap: 14px; min-height: 62px; padding: 10px 22px;
+             border-radius: 22px; color: var(--snow); text-decoration: none; text-align: left;
+             transition: transform .25s var(--ease); }
+  .links a:active { transform: scale(.98); }
+  @media (hover: hover) { .links a:hover { transform: scale(1.02); } }
+  .links .solid { background: var(--snow); color: var(--night); }
+  .links svg { flex: none; width: 22px; height: 22px; }
+  .links span { flex: 1; display: flex; flex-direction: column; }
+  .links b { font-size: 17px; font-weight: 600; letter-spacing: -.01em; }
+  .links small { font-size: 13px; opacity: .68; margin-top: 1px; }
+  .links .go { flex: none; opacity: .5; font-size: 20px; }
+  .foot { position: relative; z-index: 1; margin-top: 40px; font-size: 12px; line-height: 1.6;
+          color: rgba(245,245,247,.55); text-align: center; }
+  .foot a { color: inherit; }
+</style>
+</head>
+<body>
+<main class="stage">
+  <div class="col">
+    <img class="icon" src="/assets/icon.png" width="96" height="96" alt="">
+    <span class="lockup" aria-label="Haku"><span class="dot" aria-hidden="true"></span><span class="word">HAKU</span><span class="kana" lang="ja" aria-hidden="true">ハク</span></span>
+    <h1>Shoot through<br>a film look.</h1>
+    <p class="lede">A film camera for iPhone. Ten film looks, three camera bodies, and nothing baked in.</p>
+    <ul class="links">
+      <li><a class="solid" href="https://apps.apple.com/app/apple-store/id6798982888?pt=129278629&amp;ct=ig-bio&amp;mt=8">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.3 1.3-2.7 1.3-2.7s-2.4-1-2.4-4zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>
+        <span><b>Download on the App Store</b><small>Free download for iPhone</small></span>
+        <span class="go" aria-hidden="true">›</span></a></li>
+      <li><a class="glass" href="/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></g></svg>
+        <span><b>The website</b><small>hakufilmcamera.app</small></span>
+        <span class="go" aria-hidden="true">›</span></a></li>
+      <li><a class="glass" href="/recipes/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h5"/></g></svg>
+        <span><b>Community recipes</b><small>Shared by people who shoot Haku</small></span>
+        <span class="go" aria-hidden="true">›</span></a></li>
+      <li><a class="glass" href="/support/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.6"/><circle cx="12" cy="16.9" r=".4" fill="currentColor"/></g></svg>
+        <span><b>Help and support</b><small>How the camera, looks and editor work</small></span>
+        <span class="go" aria-hidden="true">›</span></a></li>
+    </ul>
+  </div>
+  <p class="foot">#shotonhaku · Made by Beju Consulting Inc. · <a href="/privacy/">Privacy</a></p>
+</main>
+</body>
+</html>
