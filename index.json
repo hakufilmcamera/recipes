@@ -900,7 +900,7 @@
       ],
       "name": "Umi\u2019s Portrait",
       "author": "Bren",
-      "note": "Soft and warm, only a little golden, like window light on a lazy afternoon. Made to soften Umi under harsh light, and it carries the same lazy softness to other subjects and scenes.",
+      "note": "Late light through a window. Muted warmth, a gentle roll-off in the highlights, shadows that never crush. Made for Umi, and it softens anything else the same way.",
       "recipe": {
         "edit": {
           "temperatureK": 6200,
@@ -1017,7 +1017,7 @@
         "mxk7ujnz-qxtqn5-3"
       ],
       "strengths": [
-        100,
+        70,
         75,
         65
       ]
